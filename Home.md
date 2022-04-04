@@ -1,7 +1,7 @@
 Welcome to the colors wiki!
 <br>
 
-At the Beginning of Time (January 1st, 1970 at 00:00:00 UTC) - at least for UNIX, there was a defined color map relating color names to RGB values. For example, Antique White" was defined as:   red 250, green 235, blue 215 and Light Goldenrod was red 238, green 221, blue 130.
+At the Beginning of Time (January 1st, 1970 at 00:00:00 UTC) - at least for UNIX, there was a defined color map relating color names to RGB values. For example, <b>Antique White</b> was defined as:   red 250, green 235, blue 215 and Light Goldenrod was red 238, green 221, blue 130.
 
 There were some 900 colors defined in the original RGB table - many redundant
 
